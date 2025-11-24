@@ -1,8 +1,8 @@
 
 // --------- CONFIG (replace with your EmailJS keys if you want real sending) ----------
-const EMAILJS_PUBLIC_KEY   = 'PC_fKASnnpI4NQq-B'; // optional
+const EMAILJS_PUBLIC_KEY   = 'jyyx_zwkCfEc1xrCy'; // optional
 const EMAILJS_SERVICE_ID   = 'service_6dqibj5';
-const EMAILJS_TEMPLATE_ID  = 'template_8s0c1md';
+const EMAILJS_TEMPLATE_ID  = 'template_bghserb';
 // ----------------------------------------------------------------------------------
 
 // Initialize EmailJS
